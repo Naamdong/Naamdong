@@ -1,8 +1,9 @@
-- 👋 Hi, I’m @Naamdong
-- 👀 I’m interested in software development 
-- 🌱 I’m currently learning web development 
-- 💞️ I’m looking to collaborate on with big tech gaints
-- 📫 How to reach me @ tabanbiel61@gmail.com
+- 👋 Hi, I'm @Naamdong
+- 📊 I'm interested in Data Science, Data Engineering, and AI/ML.
+- 🌱 Currently learning data pipelines, Python, SQL, analytics, and little bit of backend development.
+- 🔬 Passionate about building data-driven solutions, exploring machine learning, and turning raw data into actionable insights.
+- 🤝 Looking to collaborate on open-source data projects, AI research, and impactful technology solutions.
+- 📫 Reach me at: tabanbiel61@gmail.com
 
 <!---
 Naamdong/Naamdong is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
